@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creepy World</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base page styling */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            background-color: #050000;
+            background-image: url('horror-background.jpg');
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            overflow: hidden; /* Prevents scrollbars */
+        }
+
+        /* Dark radial overlay to make the edges darker and focus the center */
+        .content-overlay {
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: radial-gradient(circle, rgba(0,0,0,0.3) 0%, rgba(0,0,0,0.85) 100%);
+        }
+
+        /* Classical Horror Title Styling */
+        h1 {
+            font-family: 'Cinzel Decorative', serif;
+            
+            /* Stretches the text vertically across the screen */
+            display: flex;
+            flex-direction: column;
+            justify-content: space-evenly;
+            height: 80vh; /* Takes up 80% of the screen's vertical height */
+            margin: 0;
+            text-align: center;
+            
+            /* Ghostly pale silver to stand out against the red/black background */
+            color: #f0f0f0; 
+            font-size: 6rem;
+            line-height: 1;
+            letter-spacing: 12px;
+            text-transform: uppercase;
+            
+            /* Heavy black shadows for readability, with a dark red eerie glow */
+            text-shadow: 
+                4px 4px 10px #000000, 
+                -4px -4px 10px #000000, 
+                0 0 20px #000000,
+                0 0 40px #aa0000; 
+            
+            animation: breath 4s ease-in-out infinite;
+        }
+
+        /* Styling for the middle words for a better classical poster layout */
+        h1 .small-text {
+            font-size: 3rem;
+            color: #cccccc; /* Slightly darker silver for depth */
+            letter-spacing: 20px;
+            text-shadow: 3px 3px 10px #000000, 0 0 20px #aa0000;
+        }
+
+        /* Slow, eerie breathing animation */
+        @keyframes breath {
+            0%, 100% { transform: scale(1); filter: drop-shadow(0 0 10px #aa0000); }
+            50% { transform: scale(1.03); filter: drop-shadow(0 0 25px #ff0000); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="content-overlay">
+        <h1>
+            <span>Welcome</span>
+            <span class="small-text">to the</span>
+            <span>Creepy</span>
+            <span>World</span>
+        </h1>
+    </div>
+
+</body>
+</html>
